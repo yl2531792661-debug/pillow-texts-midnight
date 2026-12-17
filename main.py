@@ -1,6 +1,7 @@
 """Pillow texts you at midnight, for a make.fun bounty.
 
 A breakup-style text from the thing that absorbs every thought.
+Revised: the dumping pun carries the whole line.
 """
 import os
 
